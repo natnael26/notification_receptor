@@ -1,0 +1,12 @@
+{
+  "jobOrderRequests": "Job Order Requests",
+  "submitNewJobOrder": "Submit New Job Order",
+  "vehicleType": "Vehicle Type",
+  "problemDetails": "Problem Details",
+  "materialsRequired": "Materials Required",
+  "submit": "Submit",
+  "jobOrderStatus": "Job Order Status",
+  "vehicle": "Vehicle",
+  "status": "Status",
+  "noJobOrdersFound": "No job orders found"
+}

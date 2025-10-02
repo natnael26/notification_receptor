@@ -1,0 +1,26 @@
+[
+    {
+        "id": "REQ68111feb5d569",
+        "status": "Pending",
+        "vehicle": "\u1352\u12ad \u12a0\u1355",
+        "problem_details": "\u12e8\u1206\u1290 \u127d\u130d\u122d",
+        "materials_required": "\u12e8\u1206\u1290 \u1290\u1308\u122d",
+        "timestamp": "2025-04-29 20:52:27"
+    },
+    {
+        "id": "REQ68111cd32167c",
+        "status": "Pending",
+        "vehicle": "isuzu",
+        "problem_details": "cables needed",
+        "materials_required": "cables",
+        "timestamp": "2025-04-29 20:39:15"
+    },
+    {
+        "id": "REQ6811191f80823",
+        "status": "Pending",
+        "vehicle": "sino truck",
+        "problem_details": "needed some concreate at site 17",
+        "materials_required": "concreate",
+        "timestamp": "2025-04-29 20:23:27"
+    }
+]

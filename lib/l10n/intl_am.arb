@@ -1,0 +1,12 @@
+{
+  "jobOrderRequests": "የተጠየቀ ስራ ትዕዛዝ",
+  "submitNewJobOrder": "አዲስ የስራ ትዕዛዝ ያቀርቡ",
+  "vehicleType": "የተሽከርካሪ አይነት",
+  "problemDetails": "የችግሩ ዝርዝር",
+  "materialsRequired": "የሚያስፈልጉ እቃዎች",
+  "submit": "አቅርብ",
+  "jobOrderStatus": "የስራ ትዕዛዝ ሁኔታ",
+  "vehicle": "ተሽከርካሪ",
+  "status": "ሁኔታ",
+  "noJobOrdersFound": "የስራ ትዕዛዞች አልተገኙም"
+}
